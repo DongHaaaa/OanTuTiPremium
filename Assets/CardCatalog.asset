@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: CardCatalog
+  m_EditorClassIdentifier: Assembly-CSharp:OanTuTiPremium.UI:CardCatalogSO
+  cards:
+  - id: 1
+    category: 0
+    subType: 1
+    cardName: "B\xFAa"
+    countInDeck: 10
+    description: "-1HP c\u1EE7a \u0111\u1ED1i th\u1EE7 n\u1EBFu \u0111\u1ED1i th\u1EE7
+      ra k\xE9o."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 1)."
+    icon: {fileID: 21300000, guid: f36de537cc7e6614e971586203db54af, type: 3}
+  - id: 2
+    category: 0
+    subType: 2
+    cardName: "K\xE9o"
+    countInDeck: 10
+    description: "-1HP c\u1EE7a \u0111\u1ED1i th\u1EE7 n\u1EBFu \u0111\u1ED1i th\u1EE7
+      ra bao."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 1)."
+    icon: {fileID: 21300000, guid: f1ea37a62a975b746a03822947d15485, type: 3}
+  - id: 3
+    category: 0
+    subType: 3
+    cardName: Bao
+    countInDeck: 10
+    description: "-1HP c\u1EE7a \u0111\u1ED1i th\u1EE7 n\u1EBFu \u0111\u1ED1i th\u1EE7
+      ra b\xFAa."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 1)."
+    icon: {fileID: 21300000, guid: 5e117b94caf286c44a3c4f3e1637396f, type: 3}
+  - id: 4
+    category: 0
+    subType: 4
+    cardName: "Ta l\xE0 b\xE0i v\u1EA1n n\u0103ng!"
+    countInDeck: 2
+    description: "Bi\u1EBFn th\xE0nh m\u1ED9t l\xE1 b\xE0i c\u01A1 b\u1EA3n t\xF9y
+      ch\u1ECDn (v\u1EABn bi\u1EBFn th\xE0nh l\xE1 b\u1ECB Phong \u1EA5n \u0111\u01B0\u1EE3c)."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 1)."
+    icon: {fileID: 21300000, guid: 41b160d889e482c4ba23554cae58da58, type: 3}
+  - id: 5
+    category: 1
+    subType: 0
+    cardName: "K\u1EBB C\u01B0\u1EDBp"
+    countInDeck: 3
+    description: "C\u01B0\u1EDBp 1 l\xE1 b\xE0i c\u1EE7a \u0111\u1ED1i th\u1EE7 (b\u1ED1c
+      ng\u1EABu nhi\xEAn)."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 2)."
+    icon: {fileID: 21300000, guid: 6250073a5e2a4de42898eaa5958d981d, type: 3}
+  - id: 6
+    category: 1
+    subType: 0
+    cardName: "T\xF4i nh\u1EB7t \u0111\u01B0\u1EE3c HP"
+    countInDeck: 2
+    description: "T\u0103ng 1HP cho b\u1EA3n th\xE2n."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 2)."
+    icon: {fileID: 21300000, guid: 471e905af5b58cc409a67f3e3378dfeb, type: 3}
+  - id: 7
+    category: 1
+    subType: 0
+    cardName: "X\xE1o b\xE0i!"
+    countInDeck: 1
+    description: "\u0110\u1EC3 l\u1EA1i to\xE0n b\u1ED9 b\xE0i tr\xEAn tay v\xE0o
+      l\u1EA1i b\u1ED9 b\xE0i v\xE0 x\xE1o, b\u1ED1c l\u1EA1i s\u1ED1 b\xE0i t\u01B0\u01A1ng
+      \u1EE9ng (kh\xF4ng t\xEDnh l\xE1 b\xE0i n\xE0y)."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 2)."
+    icon: {fileID: 21300000, guid: 28239ee6528d5a24a999353685e81cf4, type: 3}
+  - id: 8
+    category: 1
+    subType: 0
+    cardName: "Phong \u1EA5n"
+    countInDeck: 3
+    description: "Ch\u1ECDn 1 trong 3 l\xE1 c\u01A1 b\u1EA3n (B\xFAa, K\xE9o, Bao)
+      v\xE0 ch\u1EB7n \u0111\u1ED1i th\u1EE7 s\u1EED d\u1EE5ng l\xE1 \u0111\xF3 \u1EDF
+      l\u01B0\u1EE3t k\u1EBF ti\u1EBFp (tr\u1EEB b\xE0i v\u1EA1n n\u0103ng)."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 2)."
+    icon: {fileID: 21300000, guid: e7ab4bf0f279dad45945261b3c3ddd52, type: 3}
+  - id: 9
+    category: 1
+    subType: 0
+    cardName: "Thi\xEAn nh\xE3n"
+    countInDeck: 2
+    description: "Xem t\u1EA5t c\u1EA3 c\xE1c l\xE1 b\xE0i c\u01A1 b\u1EA3n hi\u1EC7n
+      c\xF3 c\u1EE7a \u0111\u1ED1i th\u1EE7."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 2)."
+    icon: {fileID: 21300000, guid: 00c6bb4e909e07447b187294f91e1e35, type: 3}
+  - id: 10
+    category: 1
+    subType: 0
+    cardName: Tham Lam
+    countInDeck: 2
+    description: "R\xFAt th\xEAm 2 l\xE1 t\u1EEB b\u1ED9 b\xE0i."
+    condition: "Ch\u1EC9 \u0111\u01B0\u1EE3c d\xF9ng trong l\u01B0\u1EE3t m\xECnh
+      (Turn 2)."
+    icon: {fileID: 21300000, guid: b671d18ac3f1f0a4bbbf295c1e9a4692, type: 3}
+  - id: 11
+    category: 2
+    subType: 0
+    cardName: "T\xF4i C\xF3 Khi\xEAn!"
+    countInDeck: 2
+    description: "B\u1EA3o v\u1EC7 ng\u01B0\u1EDDi s\u1EED d\u1EE5ng kh\u1ECFi 1
+      l\u1EA7n m\u1EA5t HP."
+    condition: "C\xF3 th\u1EC3 k\xEDch ho\u1EA1t khi b\u1ECB m\u1EA5t HP."
+    icon: {fileID: 21300000, guid: df54543bdb66fad47a96ceba2e0eaa32, type: 3}
+  - id: 12
+    category: 2
+    subType: 0
+    cardName: "G\u1EADy \xF4ng \u0111\u1EADp l\u01B0ng \xF4ng!"
+    countInDeck: 2
+    description: "Khi b\u1ECB t\u1EA5n c\xF4ng, c\u01B0\u1EDBp 1 l\xE1 b\xE0i c\u01A1
+      b\u1EA3n tr\xEAn tay \u0111\u1ED1i th\u1EE7 v\xE0 thay l\xE1 b\xE0i v\u1EEBa
+      \u0111\xE1nh b\u1EB1ng l\xE1 \u0111\xF3. N\u1EBFu \u0111\u1ED1i th\u1EE7 kh\xF4ng
+      c\xF3 b\xE0i c\u01A1 b\u1EA3n, l\xE1 n\xE0y b\u1ECB h\u1EE7y."
+    condition: "K\xEDch ho\u1EA1t khi b\u1EA1n v\xE0 \u0111\u1ED1i th\u1EE7 c\xF9ng
+      \u0111\xE1nh b\xE0i c\u01A1 b\u1EA3n v\xE0 b\u1EA1n thua."
+    icon: {fileID: 21300000, guid: 853798dd4655f594e86f8f070f87a4bb, type: 3}
+  - id: 13
+    category: 2
+    subType: 0
+    cardName: "G\u1EA5p \u0111\xF4i n\u1ED7i \u0111au"
+    countInDeck: 2
+    description: "N\u1EBFu \u0111\u1ED1i th\u1EE7 v\xE0 b\u1EA1n \u0111\u1EC1u ra
+      b\xE0i c\u01A1 b\u1EA3n v\xE0 b\u1EA1n th\u1EAFng, d\xF9ng l\xE1 b\xE0i n\xE0y
+      s\u1EBD -2HP c\u1EE7a \u0111\u1ED1i th\u1EE7."
+    condition: "K\xEDch ho\u1EA1t khi b\u1EA1n th\u1EAFng trong \u0111\u1EA5u b\xE0i
+      c\u01A1 b\u1EA3n."
+    icon: {fileID: 21300000, guid: ee4705bea96339643839733538bcfd46, type: 3}
+  - id: 14
+    category: 2
+    subType: 0
+    cardName: "Ta l\xE0 th\u1EA7n b\xE0i!"
+    countInDeck: 2
+    description: "H\u1EE7y b\u1ECF hi\u1EC7u \u1EE9ng c\u1EE7a b\xE0i ph\xE9p/b\u1EABy
+      \u0111\u1ED1i th\u1EE7 d\xF9ng."
+    condition: "K\xEDch ho\u1EA1t khi \u0111\u1ED1i th\u1EE7 d\xF9ng b\xE0i ph\xE9p/b\u1EABy."
+    icon: {fileID: 21300000, guid: 5fc822f8e54fb224b85d0f1b3141cf5f, type: 3}
+  - id: 15
+    category: 2
+    subType: 0
+    cardName: "T\u1EEB \u0111i\u1EC3n c\u1EE7a ta kh\xF4ng c\xF3 \"h\xF2a\"!"
+    countInDeck: 2
+    description: "Khi b\u1EA1n v\xE0 \u0111\u1ED1i th\u1EE7 ra b\xE0i c\u01A1 b\u1EA3n
+      v\xE0 h\xF2a, s\u1EED d\u1EE5ng l\xE1 b\xE0i n\xE0y s\u1EBD gi\xFAp b\u1EA1n
+      th\u1EAFng."
+    condition: "K\xEDch ho\u1EA1t khi b\u1EA1n h\xF2a trong l\u01B0\u1EE3t \u0111\u1EA5u
+      c\u01A1 b\u1EA3n."
+    icon: {fileID: 21300000, guid: f47c9ad279ba4bc4098952bed63cdace, type: 3}
+  - id: 16
+    category: 2
+    subType: 0
+    cardName: "S\u1ED1ng \u1EDF \u0111\u1EDDi \u0111\u1EEBng tham lam"
+    countInDeck: 1
+    description: "Khi \u0111\u1ED1i th\u1EE7 s\u1EED d\u1EE5ng Tham Lam, k\xEDch
+      ho\u1EA1t l\xE1 b\xE0i n\xE0y s\u1EBD -1HP c\u1EE7a \u0111\u1ED1i th\u1EE7."
+    condition: "K\xEDch ho\u1EA1t khi \u0111\u1ED1i th\u1EE7 d\xF9ng \"Tham Lam\"."
+    icon: {fileID: 21300000, guid: 3b2940a7297ca9b4ab4e1ab40b02c3f1, type: 3}

@@ -1,0 +1,474 @@
+fileFormatVersion: 2
+guid: 0f525097ee28dd14db71ba688fb8ca49
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -902086654454736923
+    second: HP_0
+  - first:
+      213: 134086666222474253
+    second: HP_1
+  - first:
+      213: -9089433526600752901
+    second: HP_2
+  - first:
+      213: 7718214077910111717
+    second: HP_3
+  - first:
+      213: -8256768769314716307
+    second: HP_4
+  - first:
+      213: -4962748474444153908
+    second: HP_5
+  - first:
+      213: -2650779958911644532
+    second: HP_6
+  - first:
+      213: -7769573381779235884
+    second: HP_7
+  - first:
+      213: -6349709452518448413
+    second: HP_8
+  - first:
+      213: 1748214420665980030
+    second: HP_9
+  - first:
+      213: 2840052848382091625
+    second: HP_10
+  - first:
+      213: -1285436172399763982
+    second: HP_11
+  - first:
+      213: 761627438963066298
+    second: HP_12
+  - first:
+      213: -4867842095084157557
+    second: HP_13
+  - first:
+      213: 3129109906697280852
+    second: HP_14
+  - first:
+      213: -415997937769602205
+    second: HP_15
+  - first:
+      213: 3421815845177026993
+    second: HP_16
+  - first:
+      213: -4738066545454697108
+    second: HP_17
+  - first:
+      213: -8957598041902224698
+    second: HP_18
+  - first:
+      213: 1897703201422843001
+    second: HP_19
+  - first:
+      213: -6109099793392624386
+    second: HP_20
+  - first:
+      213: 2159566926807709208
+    second: HP_21
+  - first:
+      213: 1040998057544390791
+    second: HP_22
+  - first:
+      213: 4883125223292710380
+    second: HP_23
+  - first:
+      213: 9001971577667744481
+    second: HP_24
+  - first:
+      213: -1231674946554415614
+    second: HP_25
+  - first:
+      213: 493830158075324941
+    second: HP_26
+  - first:
+      213: 5617934262525366157
+    second: HP_27
+  - first:
+      213: -1803598751675712824
+    second: HP_28
+  - first:
+      213: 2794106666334592079
+    second: HP_29
+  - first:
+      213: -8404030711923782138
+    second: HP_30
+  - first:
+      213: -7042554932098797671
+    second: HP_31
+  - first:
+      213: 6272860391328963242
+    second: HP_32
+  - first:
+      213: -4876437286453814961
+    second: HP_33
+  - first:
+      213: 6770106789461041447
+    second: HP_34
+  - first:
+      213: 7071438897480429710
+    second: HP_35
+  - first:
+      213: 4181075654768062313
+    second: HP_36
+  - first:
+      213: 8809360963920682231
+    second: HP_37
+  - first:
+      213: -7841653726309204433
+    second: HP_38
+  - first:
+      213: 8939967768298369358
+    second: HP_39
+  - first:
+      213: 8106899932787933124
+    second: HP_40
+  - first:
+      213: 5007447783059519576
+    second: HP_41
+  - first:
+      213: 5810580810574649310
+    second: HP_42
+  - first:
+      213: -2474669992970560900
+    second: HP_43
+  - first:
+      213: 4816023375817345011
+    second: HP_44
+  - first:
+      213: 864922069930695233
+    second: HP_45
+  - first:
+      213: 8720355649326266246
+    second: HP_46
+  - first:
+      213: 46585890871728743
+    second: HP_47
+  - first:
+      213: -1536630011406424304
+    second: HP_48
+  - first:
+      213: -6355749537739055549
+    second: HP_49
+  - first:
+      213: 1029288466821744003
+    second: HP_50
+  - first:
+      213: -5205370802724216255
+    second: HP_51
+  - first:
+      213: 3240232076546453464
+    second: HP_52
+  - first:
+      213: 7164618329399850932
+    second: HP_53
+  - first:
+      213: 5985082909572193664
+    second: HP_54
+  - first:
+      213: 2139399126037181764
+    second: HP_55
+  - first:
+      213: -6526597261161327494
+    second: HP_56
+  - first:
+      213: -6503946540822861653
+    second: HP_57
+  - first:
+      213: 1639285950989814654
+    second: HP_58
+  - first:
+      213: 1094444856016523653
+    second: HP_59
+  - first:
+      213: -782995456862535626
+    second: HP_60
+  - first:
+      213: -6561924101294161684
+    second: HP_61
+  - first:
+      213: -3233949827486415964
+    second: HP_62
+  - first:
+      213: -7508240465716080802
+    second: HP_63
+  - first:
+      213: -786734794604005344
+    second: HP_64
+  - first:
+      213: -8698248172913242272
+    second: HP_65
+  - first:
+      213: -3665007546737871296
+    second: HP_66
+  - first:
+      213: -6333692258570959641
+    second: HP_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HP_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 341
+        width: 303
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7da9c97f42b73f0800000000000000
+      internalID: -902086654454736923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_1
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 341
+        width: 303
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d049e4dcc1f5cd100800000000000000
+      internalID: 134086666222474253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_2
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 341
+        width: 303
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0af6d8d58dbd180800000000000000
+      internalID: -9089433526600752901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_3
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 341
+        width: 303
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5504e9fca9c1b60800000000000000
+      internalID: 7718214077910111717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_4
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 341
+        width: 303
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d650570fc801a6d80800000000000000
+      internalID: -8256768769314716307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_5
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 341
+        width: 303
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbf4276e86c02bb0800000000000000
+      internalID: -4962748474444153908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6578b4f600a7a1842ad07122a67074a7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":352.0,"y":524.0},"gridSpriteOffset":{"x":10.0,"y":200.0},"gridSpritePadding":{"x":10.0,"y":200.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      HP_0: -902086654454736923
+      HP_1: 134086666222474253
+      HP_2: -9089433526600752901
+      HP_3: 7718214077910111717
+      HP_4: -8256768769314716307
+      HP_5: -4962748474444153908
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
